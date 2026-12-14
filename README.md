@@ -13,6 +13,20 @@
 
 
 
+## Índice
+
+- 📖 [Planteamiento](#planteamiento)
+- 🎞️ [Caso 1 · dotLottie](#re-descubriendo-la-hibridación-caso-1--dotlottie)
+  - [Del vídeo al `.json`](#del-vídeo-al-json)
+  - [La animación que aprende a reaccionar](#la-animación-que-aprende-a-reaccionar)
+  - [Sin perder nada por el camino](#sin-perder-nada-por-el-camino)
+- 🎮 [Caso 2 · Godot](#re-descubriendo-la-hibridación-caso-2--godot)
+  - [Godot dentro de Godot](#godot-dentro-de-godot)
+  - [Todo se puede animar](#todo-se-puede-animar)
+  - [Un motor que es de todos](#un-motor-que-es-de-todos)
+- 🔗 [El mismo motor por debajo](#el-mismo-motor-por-debajo)
+- 📚 [Referencias y bibliografía](#referencias-y-bibliografía)
+
 ## Planteamiento
 
 A mediados de los 2000 era la época de Minijuegos.com y de Calico Electrónico, la serie animada en Flash que se estrenó en internet en 2004. Inspirada por todo aquello, dibujaba mis propios personajes en FreeHand y con el resto de programas de Macromedia, Flash incluido. En 2007 empecé el ciclo de Ilustración y allí, en una asignatura, aprendí Flash y ActionScript de verdad. En Flash, la animación y el código vivían en el mismo archivo. Movías un clip por la línea de tiempo y, en el fotograma siguiente, le decías con código qué hacer cuando alguien pulsaba encima. Flash desapareció. Esa mezcla, no.
@@ -30,6 +44,7 @@ Mi tesis es esta:
 
 > La animación ha dejado de ser una imagen que se mira. Ahora es software: datos que se cambian, lógica que reacciona y código que la dibuja en cualquier pantalla. dotLottie y Godot son dos híbridos de ese cambio. Y en los dos importa quién controla la herramienta.
 
+[↑ Volver al índice](#índice)
 
 ## Re-descubriendo la hibridación: Caso 1 · dotLottie
 
@@ -49,6 +64,16 @@ Las **state machines** dan estados a la animación: reposo, *hover*, pulsado, ca
 
 Un motion token es lo que Manovich llama un **parámetro**: un valor que cambia el resultado sin tocar el programa (Manovich, 2013, cap. 4, «Parámetros»). Y una state machine es lógica de interfaz metida dentro de la animación. Si la animación solo estuviera al lado de un botón, sería multimedia: cada medio en su sitio, con su lenguaje. En dotLottie el botón está dentro de la animación. Aquí está el híbrido. Para Manovich, en un híbrido los lenguajes de distintos medios «intercambian propiedades» y crean algo nuevo (Manovich, 2013, cap. 3, «Comparación entre hibridez y multimedia»). En dotLottie, los gráficos en movimiento toman la lógica de la interfaz y las variables de un sistema de diseño. El resultado ya no es ni un vídeo ni un componente.
 
+```mermaid
+flowchart LR
+    A["Animación de After Effects<br/>(gráficos en movimiento)"] --> D(("Archivo<br/>dotLottie"))
+    B["State machines<br/>(lógica de interfaz)"] --> D
+    C["Motion tokens<br/>(sistema de diseño)"] --> D
+    D --> E["Una animación que reacciona<br/>y cambia de estilo"]
+```
+
+*Los tres lenguajes que se mezclan en dotLottie.*
+
 ![Animación dotLottie de una skater que salta y cambia de tema](assets/lottie-skater.gif)
 
 [▶ Ver el vídeo en alta calidad](assets/lottie-skater.mp4)
@@ -63,6 +88,7 @@ Los diseñadores querían hacer interacciones complejas y que se reprodujeran ta
 
 Hoy usan el formato empresas como Duolingo, Uber, DisneyNOW, Walmart e Instacart (LottieFiles, s. f.-a). Flash ya mezclaba animación y código. La diferencia es dónde vive ahora.
 
+[↑ Volver al índice](#índice)
 
 ## Re-descubriendo la hibridación: Caso 2 · Godot
 
@@ -84,6 +110,16 @@ Y hay quien lo ha hecho. **Pixelorama** es un editor de pixel art libre, para sp
 
 Manovich recuerda que Alan Kay imaginaba el ordenador como un **metamedio** en el que los usuarios no solo usarían los medios, también inventarían otros nuevos con las mismas herramientas (Manovich, 2013, cap. 1, «El ordenador como metamedio»). Godot lo hace literal. La frontera entre el programa que crea y lo que se crea con él desaparece.
 
+```mermaid
+flowchart TD
+    M(("Motor<br/>Godot")) --> E["El editor de Godot"]
+    M --> J["Mis juegos"]
+    M --> P["Otras herramientas,<br/>como Pixelorama"]
+    E -.->|con él creo| J
+```
+
+*La herramienta y la obra salen del mismo motor.*
+
 ### Todo se puede animar
 
 En Godot, una escena es un árbol de piezas: un sprite, un sonido, un cuerpo con física, un script. Hasta aquí sería multimedia, cada medio en su sitio. El cruce llega con la animación. El reproductor de animaciones puede animar cualquier propiedad de cualquier pieza, también las variables del código (Godot Engine, s. f.-b).
@@ -102,6 +138,7 @@ McMillan cuenta cómo era el software libre antes de GitHub. Un grupo de «cuida
 
 Gea (2022) llama a esto **co-creación**: comunidades de iguales que se organizan solas y crean productos abiertos que benefician a todos, como Linux o la Wikipedia. Si a Godot le falta algo, cualquiera puede añadirlo.
 
+[↑ Volver al índice](#índice)
 
 ## El mismo motor por debajo
 
@@ -122,6 +159,8 @@ El formato y el código que lo reproduce pasan la prueba. La herramienta para cr
 Esta PEC se escribe con la misma filosofía: Markdown, GitHub y licencia Creative Commons, como pide Gea para el conocimiento abierto. McMillan ya contaba en 2012 que en GitHub no solo había código, también libros (McMillan, 2012). Si Manovich escribiera hoy la segunda edición, quizá la escribiría así. Y tendría que preguntarse quién controla las herramientas con las que se crean los híbridos.
 
 En Flash, mi animación vivía dentro de un plugin cerrado. Hoy vive en un `.json` que dibuja un motor libre. Lo que todavía no es del todo libre es la herramienta para hacerla.
+
+[↑ Volver al índice](#índice)
 
 ## Referencias y bibliografía
 
@@ -146,7 +185,10 @@ En Flash, mi animación vivía dentro de un plugin cerrado. Hoy vive en un `.jso
 - Orama Interactive. (s. f.). *Pixelorama* [Software]. GitHub. https://github.com/Orama-Interactive/Pixelorama
 - ThorVG. (s. f.). *ThorVG* [Software]. GitHub. https://github.com/thorvg/thorvg
 
+[↑ Volver al índice](#índice)
 
 ----
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0.
+[![Licencia CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
+
+Licencia: Material Creative Commons desarrollado bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
