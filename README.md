@@ -43,7 +43,7 @@ Y un texto se puede reescribir.
 
 ### La animación que aprende a reaccionar
 
-Trabajé dos años en LottieFiles, de 2023 a agosto de 2025, en el equipo de *dev tools*. Allí ampliamos Lottie a **dotLottie**, de forma programática y en la interfaz. El formato añade dos cosas que el vídeo nunca tuvo.
+Trabajé dos años en LottieFiles, de 2023 a agosto de 2025, en el equipo de *dev tools*. Allí ampliamos Lottie a **dotLottie**, de forma programática y en la interfaz (LottieFiles, s. f.-b). El formato añade dos cosas que el vídeo nunca tuvo.
 
 Las **state machines** dan estados a la animación: reposo, *hover*, pulsado, cargando. Pasa de uno a otro cuando ocurre algo, un clic, un gesto o un dato (LottieFiles, s. f.-e). Los **motion tokens** permiten cambiar colores y estilo con *theming*, sin volver a animar (LottieFiles, s. f.-d).
 
@@ -103,9 +103,48 @@ McMillan cuenta cómo era el software libre antes de GitHub. Un grupo de «cuida
 Gea (2022) llama a esto **co-creación**: comunidades de iguales que se organizan solas y crean productos abiertos que benefician a todos, como Linux o la Wikipedia. Si a Godot le falta algo, cualquiera puede añadirlo.
 
 
-### Referencias y Bibliografía
+## El mismo motor por debajo
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+Hay un detalle que une los dos casos. Los reproductores oficiales de dotLottie dibujan con **ThorVG**, un motor de gráficos vectoriales libre (LottieFiles, 2024; ThorVG, s. f.). Godot también lo usa (Godot Engine, s. f.-c). Una animación hecha en After Effects y un juego de una game jam pasan por el mismo código abierto.
+
+A mí el *open source* me importa mucho. Por eso entré a trabajar en LottieFiles al principio. Lottie, el `.json`, es abierto, y el código que reproduce dotLottie también lo es (LottieFiles, 2024). Pero para trabajar el *theming* o las state machines necesitas Lottie Creator, y para guardar el archivo, versionarlo o compartirlo necesitas la cuenta Pro. La propia empresa lo dice: el editor es gratis, pero las cuentas gratuitas «solo pueden exportar cinco animaciones» (LottieFiles, s. f.-c).
+
+Gea (2022) propone una prueba para saber si un contenido es abierto de verdad: las **5R**. Retener (descargarlo y guardarlo), reusar, revisar, remezclar y redistribuir. Aplicada a mis casos, sale esto:
+
+| | Retener | Reusar | Revisar | Remezclar | Redistribuir |
+|---|---|---|---|---|---|
+| Godot | ✅ | ✅ | ✅ | ✅ | ✅ |
+| *Runtime* de dotLottie | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Lottie Creator (cuenta gratuita) | ⚠️ cinco exportaciones | ✅ | ✅ | ✅ | ⚠️ |
+
+El formato y el código que lo reproduce pasan la prueba. La herramienta para crearlo, no del todo: retener y redistribuir tienen límite.
+
+Esta PEC se escribe con la misma filosofía: Markdown, GitHub y licencia Creative Commons, como pide Gea para el conocimiento abierto. McMillan ya contaba en 2012 que en GitHub no solo había código, también libros (McMillan, 2012). Si Manovich escribiera hoy la segunda edición, quizá la escribiría así. Y tendría que preguntarse quién controla las herramientas con las que se crean los híbridos.
+
+En Flash, mi animación vivía dentro de un plugin cerrado. Hoy vive en un `.json` que dibuja un motor libre. Lo que todavía no es del todo libre es la herramienta para hacerla.
+
+## Referencias y bibliografía
+
+- Alberich-Pascual, J. (2018). Elementos de la creatividad multimedia: apropiación, remediación, hibridación. *Mosaic*, (156). https://doi.org/10.7238/m.n156.1803
+- Anthropic. (2026). *Claude* [Modelo de lenguaje grande]. https://claude.ai
+- Bolter, J. D., y Grusin, R. (2000). *Remediation: Understanding new media*. MIT Press.
+- Codrops. (2026, 24 de octubre). *Carmen Ansio*. https://tympanus.net/codrops/2026/10/24/carmen-ansio/
+- Figma. (2025). *Config 2025: How to make interactive animations with Figma with Carmen Ansio* [Vídeo]. YouTube. https://www.youtube.com/watch?v=AxLIfW9y5yw
+- Gea Megías, M. (2022). Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto. En J. Alberich y D. Sánchez-Mesa (Eds.), *Transmedialización y crowdsourcing en la cultura mediática contemporánea* (pp. 35-57). Editorial Universidad de Granada. https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
+- Godot Engine. (s. f.-a). *Godot's design philosophy*. Godot Docs. https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html
+- Godot Engine. (s. f.-b). *Introduction to the animation features*. Godot Docs. https://docs.godotengine.org/en/stable/tutorials/animation/introduction.html
+- Godot Engine. (s. f.-c). *Third-party libraries* [Repositorio]. GitHub. https://github.com/godotengine/godot/tree/master/thirdparty
+- LottieFiles. (2024). *dotlottie-rs* [Software]. GitHub. https://github.com/LottieFiles/dotlottie-rs
+- LottieFiles. (s. f.-a). *Case studies*. https://lottiefiles.com/case-studies
+- LottieFiles. (s. f.-b). *dotLottie*. https://lottiefiles.com/dotlottie
+- LottieFiles. (s. f.-c). *Lottie Creator*. https://lottiefiles.com/lottie-creator
+- LottieFiles. (s. f.-d). *Motion tokens*. https://lottiefiles.com/motion-tokens
+- LottieFiles. (s. f.-e). *State machines*. https://lottiefiles.com/state-machines
+- LottieFiles. (s. f.-f). *Runtimes*. https://lottiefiles.com/runtimes
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC.
+- McMillan, R. (2012, 21 de febrero). *Lord of the Files: How GitHub Tamed Free Software (And More)*. Wired. http://www.wired.com/wiredenterprise/2012/02/github/
+- Orama Interactive. (s. f.). *Pixelorama* [Software]. GitHub. https://github.com/Orama-Interactive/Pixelorama
+- ThorVG. (s. f.). *ThorVG* [Software]. GitHub. https://github.com/thorvg/thorvg
 
 
 ----
