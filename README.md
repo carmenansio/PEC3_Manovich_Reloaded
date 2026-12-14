@@ -67,7 +67,41 @@ Hoy usan el formato empresas como Duolingo, Uber, DisneyNOW, Walmart e Instacart
 
 ## Re-descubriendo la hibridación: Caso 2 · Godot
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### Godot dentro de Godot
+
+Mis primeras game jams con Godot fueron hace unos diez años, cuando conocí a mi mejor amiga. Es ingeniera de videojuegos y le flipa Godot. Mis juegos están en [itch.io](https://carmenansio.itch.io/). Me flipan el pixel art, los sprites y la animación. A mí me va más el *front*, y un motor de videojuegos suele ser terreno del *backend*. Con Godot eso da igual. Es un motor que piensa en quien dibuja y anima, aunque programar no sea lo suyo.
+
+Su interfaz es increíble. Te deja usar Godot dentro de Godot sin tocar código: trabajas los sprites, las animaciones y la escena desde el propio editor. En una game jam lo hago todo ahí. Solo salgo para el pixel art, que dibujo en Aseprite. Siempre me ha parecido una pasada cómo gestiona los *assets* animados y los sprites.
+
+![Pixel art dibujado en Aseprite](assets/aseprite.png)
+
+*Pixel art en Aseprite, antes de pasarlo a Godot.*
+
+Lo que más me sorprendió vino después. La documentación de Godot tiene un apartado con un título que me explota la cabeza: «The Godot editor is a Godot game». El editor funciona sobre el propio motor y usa su mismo sistema de interfaz. Por eso puedes ejecutar el código de tu juego dentro del editor, o usarlo para ampliar el editor con tus propias herramientas (Godot Engine, s. f.-a).
+
+La herramienta y la obra están hechas del mismo material. Con lo que haces un juego, puedes hacerte un editor.
+
+Y hay quien lo ha hecho. **Pixelorama** es un editor de pixel art libre, para sprites, *tiles* y animaciones, programado con Godot (Orama Interactive, s. f.). Yo dibujo el pixel art en Aseprite y luego lo llevo a Godot. Con Pixelorama, la herramienta de dibujo y el motor del juego salen del mismo sitio.
+
+Manovich recuerda que Alan Kay imaginaba el ordenador como un **metamedio** en el que los usuarios no solo usarían los medios, también inventarían otros nuevos con las mismas herramientas (Manovich, 2013, cap. 1, «El ordenador como metamedio»). Godot lo hace literal. La frontera entre el programa que crea y lo que se crea con él desaparece.
+
+### Todo se puede animar
+
+En Godot, una escena es un árbol de piezas: un sprite, un sonido, un cuerpo con física, un script. Hasta aquí sería multimedia, cada medio en su sitio. El cruce llega con la animación. El reproductor de animaciones puede animar cualquier propiedad de cualquier pieza, también las variables del código (Godot Engine, s. f.-b).
+
+La línea de tiempo deja de ser cosa de dibujos. Con la misma herramienta con la que mueves un personaje, cambias la gravedad o el volumen de la música. Es lo que Manovich describe: las técnicas de distintos medios se han convertido en «elementos de software que pueden combinarse por vías que antes resultaban imposibles» (Manovich, 2013, cap. 3, «Comparación entre hibridez y multimedia»).
+
+![El editor de Godot con un sprite y su animación](assets/godot.png)
+
+*El editor de Godot durante una game jam.*
+
+### Un motor que es de todos
+
+Cuando acabo, Godot me deja exportar el juego a cualquier plataforma. Y es *open source*: el código está en GitHub y lo mejora una comunidad.
+
+McMillan cuenta cómo era el software libre antes de GitHub. Un grupo de «cuidadores de confianza» decidía qué cambios entraban en el código, y muchas mejoras se perdían por el camino porque nadie las revisaba. Git y GitHub quitaron ese filtro: cualquiera puede hacer su propia versión de un proyecto, un *fork*, y proponer los cambios de vuelta a la comunidad (McMillan, 2012). Godot se hace así. No depende de que una empresa decida qué necesitan sus usuarios.
+
+Gea (2022) llama a esto **co-creación**: comunidades de iguales que se organizan solas y crean productos abiertos que benefician a todos, como Linux o la Wikipedia. Si a Godot le falta algo, cualquiera puede añadirlo.
 
 
 ### Referencias y Bibliografía
