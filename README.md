@@ -10,7 +10,6 @@
 
 **Casos:** dotLottie · Godot
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
 
 
@@ -111,4 +110,4 @@ Gea (2022) llama a esto **co-creación**: comunidades de iguales que se organiza
 
 ----
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/)
+Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0.
